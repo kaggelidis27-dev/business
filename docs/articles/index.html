@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Blog | Rush Consulting Ltd</title>
+  <meta name="description" content="Articles from Rush Consulting Ltd.">
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://rushconsultingltd.com/articles/">
-  <meta name="description" content="Articles from Rush Consulting Ltd.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rush Consulting Ltd">
   <meta property="og:title" content="Blog | Rush Consulting Ltd">
@@ -16,61 +16,48 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/resources/images/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="icon" href="/resources/images/favicon-48.png" sizes="48x48" type="image/png">
-  <link rel="apple-touch-icon" href="/resources/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/resources/site.css?v=2026-10-16b">
+  <link rel="icon" href="../resources/images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../resources/images/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="../resources/images/apple-touch-icon.png">
+  <link rel="preload" href="../resources/fonts/medula-one-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../resources/style.css?v=2026-12-29">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">
-        <img src="/resources/images/hex-mark.png" alt="" width="273" height="183">
-        <span>
-          <span class="brand-name">Rush Consulting Ltd</span>
-          <span class="brand-tag">iGaming Consultants</span>
-        </span>
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="/#who-we-are">Who We Are</a></li>
-          <li><a href="/whatwedo/">What We Do</a></li>
-          <li><a href="/elearning/">E-learning</a></li>
-          <li><a href="/contact/">Contact Us</a></li>
-        </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="../"><img src="../resources/images/hex-mark.png" alt="" width="54" height="36">Rush Consulting Ltd</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Menu">
+          <a href="../whatwedo/">Services</a>
+          <a href="../elearning/">Courses</a>
+          <a href="../#about">About</a>
+          <a href="../contact/">Contact</a>
+        </nav>
+      </details>
+      <nav class="nav" aria-label="Main">
+          <a href="../whatwedo/">Services</a>
+          <a href="../elearning/">Courses</a>
+          <a href="../#about">About</a>
+          <a href="../contact/">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="page-head">
-      <div class="wrap">
-        <h1>Blog</h1>
-        <p>We haven't published any articles yet.</p>
-      </div>
-    </section>
+    <div class="wrap page-top">
+      <h1>Blog</h1>
+      <p class="lead" style="margin:12px 0 0">We haven’t published any articles yet. You can <a href="../elearning/">see our courses</a> instead.</p>
+    </div>
   </main>
 
-  <footer class="site-footer">
+  <footer class="foot">
     <div class="wrap">
-      <span>© 2026 Rush Consulting Ltd. All rights reserved.</span>
-      <a href="/privacy/">Privacy Policy</a>
+      <span>© 2026 Rush Consulting Ltd, Malta</span>
+      <a href="mailto:contact@rushconsultingltd.com">contact@rushconsultingltd.com</a>
+      <a href="../privacy/">Privacy policy</a>
     </div>
   </footer>
-
-  <script>
-    var toggle = document.querySelector('.menu-toggle');
-    var nav = document.getElementById('site-nav');
-    toggle.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-    });
-    nav.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
-    });
-  </script>
 </body>
 </html>
