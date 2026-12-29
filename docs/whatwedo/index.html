@@ -19,7 +19,7 @@
   <link rel="icon" href="../resources/images/favicon-48.png" sizes="48x48" type="image/png">
   <link rel="apple-touch-icon" href="../resources/images/apple-touch-icon.png">
   <link rel="preload" href="../resources/fonts/medula-one-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../resources/style.css?v=2026-12-29e">
+  <link rel="stylesheet" href="../resources/style.css?v=2026-12-29g">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://rushconsultingltd.com/#organization", "name": "Rush Consulting Ltd", "url": "https://rushconsultingltd.com/", "logo": "https://rushconsultingltd.com/resources/images/logo.png", "email": "contact@rushconsultingltd.com", "address": {"@type": "PostalAddress", "streetAddress": "Arzella, Block C, Flat 9, Qawra Road", "addressLocality": "St Paul’s Bay", "postalCode": "SPB 1905", "addressCountry": "MT"}, "sameAs": ["https://www.udemy.com/user/rush-consulting-ltd-academy/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rushconsultingltd.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://rushconsultingltd.com/whatwedo/"}]}]}</script>
 </head>
 <body>
@@ -46,45 +46,79 @@
   </header>
 
   <main id="main">
-    <div class="wrap page-top" style="padding-bottom:0">
-      <h1>What We Do</h1>
-      <p class="lead" style="margin:12px 0 clamp(32px,4vw,52px);max-width:640px">We help iGaming companies with AML and compliance, technical projects and staff training.</p>
-      <section class="grid service">
-        <h2 class="mid">Regulatory and AML consulting</h2>
-        <div>
-          <p class="lead" style="margin:0 0 16px">For operators who need their AML work done, checked or brought up to date.</p>
-          <ul class="lines"><li>Business risk assessments</li><li>AML policies and procedures</li><li>Mock FIAU audits</li><li>The AML side of licence applications</li></ul>
-        </div>
-      </section>
-      <section class="grid service">
-        <h2 class="mid">Project management</h2>
-        <div>
-          <p class="lead" style="margin:0 0 16px">We manage stand-alone technical projects from start to finish.</p>
-          <ul class="lines"><li>New market entries and operator launches</li><li>In-house wallets</li><li>Automated AML risk assessment, customer verification and transaction monitoring</li></ul>
-        </div>
-      </section>
-      <section class="grid service">
-        <h2 class="mid">Training</h2>
-        <div>
-          <p class="lead" style="margin:0 0 16px">We train your teams, and prepare people for the MLRO role.</p>
-          <ul class="lines"><li>AML, customer risk, politically exposed persons (PEPs) and sanctions</li><li>Risk, payments and fraud</li><li>MLRO candidates, for the MGA or MFSA approval process</li></ul>
-        </div>
-      </section>
-      <p style="margin:0 0 clamp(40px,5vw,64px)">Looking for a course for yourself? <a href="../elearning/">See our five courses on Udemy</a>.</p>
-    </div>
+    <section class="course-top">
+      <div class="course-title services-title">
+        <h1>What We Do</h1>
+        <p class="lead">We help iGaming companies with AML and compliance, technical projects and staff training.</p>
+        <a class="btn" href="../contact/">Contact us</a>
+      </div>
+      <img src="../resources/images/service-aml.svg" alt="" width="750" height="422" class="whole">
+    </section>
 
-    <section class="pale">
+    <section>
+      <div class="wrap section">
+        <h2>Regulatory and AML consulting</h2>
+        <p class="lead" style="margin:12px 0 0;max-width:640px">For operators who need their AML work done, checked or brought up to date.</p>
+        <div class="jobs">
+          <div>
+            <h3>Business risk assessment</h3>
+            <p>We find and rate the money laundering and terrorist financing risks in your business, look at your controls, and tell you what to fix. <a href="#risk">See an example</a></p>
+          </div>
+          <div>
+            <h3>AML policies and procedures</h3>
+            <p>We write them for your business, or bring the ones you have up to date.</p>
+          </div>
+          <div>
+            <h3>Mock FIAU audit</h3>
+            <p>We go through your AML controls the way an inspection would, so you find the gaps first.</p>
+          </div>
+          <div>
+            <h3>Licence applications</h3>
+            <p>We help with the AML side: the business risk assessment, and the AML policies and procedures.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="risk" class="pale">
       <div class="wrap section">
         <h2>What you get from a business risk assessment</h2>
-        <div class="grid split" style="margin-top:24px">
+        <div class="grid report-row">
           <div>
             <p class="lead" style="margin:0">A full report that identifies and evaluates the money laundering, terrorist financing and proliferation financing risks in your business, the controls you already have, and the risk that remains.</p>
             <p style="margin:16px 0 0">It also gives recommendations made for your company: how to close the gaps, strengthen your internal controls and meet the regulatory requirements that apply to you.</p>
           </div>
-          <div>
-            <h3>Where we look for risk</h3>
-            <ul class="lines" style="margin-top:10px"><li>Business activities</li><li>Customer base</li><li>Products and services</li><li>Geographical exposure</li><li>Delivery channels</li></ul>
+          <div class="report">
+            <table>
+              <caption>Business risk assessment <span>Example with made-up ratings</span></caption>
+              <thead><tr><th scope="col">Where we look</th><th scope="col">Risk</th><th scope="col">Controls</th><th scope="col">Risk that remains</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Business activities</th><td><span class="lv mid">Medium</span></td><td><span class="lv ctl">Strong</span></td><td><span class="lv ok">Low</span></td></tr>
+                <tr><th scope="row">Customer base</th><td><span class="lv bad">High</span></td><td><span class="lv ctl">Partial</span></td><td><span class="lv mid">Medium</span></td></tr>
+                <tr><th scope="row">Products and services</th><td><span class="lv bad">High</span></td><td><span class="lv ctl">Strong</span></td><td><span class="lv mid">Medium</span></td></tr>
+                <tr><th scope="row">Geographical exposure</th><td><span class="lv mid">Medium</span></td><td><span class="lv ctl">Partial</span></td><td><span class="lv mid">Medium</span></td></tr>
+                <tr><th scope="row">Delivery channels</th><td><span class="lv bad">High</span></td><td><span class="lv ctl">Weak</span></td><td><span class="lv bad">High</span></td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap section grid two services-two">
+        <div>
+          <img src="../resources/images/service-projects.svg" alt="" width="750" height="422" loading="lazy">
+          <h2 class="mid">Project management</h2>
+          <p class="lead">We manage stand-alone technical projects from start to finish.</p>
+          <p>That includes new market entries, operator launches and in-house wallets. We also set up automated AML risk assessment, customer verification and transaction monitoring.</p>
+        </div>
+        <div>
+          <img src="../resources/images/service-training.svg" alt="" width="750" height="422" loading="lazy">
+          <h2 class="mid">Training</h2>
+          <p class="lead">We train your teams, and prepare people for the MLRO role.</p>
+          <p>Team sessions cover AML, customer risk, politically exposed persons (PEPs), sanctions, payments and fraud. We also prepare MLRO candidates for the MGA or MFSA approval process.</p>
+          <p>Looking for a course for yourself? <a href="../elearning/">See our five courses on Udemy</a>.</p>
         </div>
       </div>
     </section>

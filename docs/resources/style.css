@@ -167,7 +167,29 @@ address { font-style: normal; }
 .others p { margin: 4px 0 0; }
 
 /* Services, contact and text pages */
-.service { grid-template-columns: 1fr 1.6fr; padding: clamp(32px, 4vw, 52px) 0; border-top: 1px solid var(--line); }
+.services-title h1 { font-size: clamp(46px, 5.4vw, 78px); }
+.jobs { display: grid; grid-template-columns: 1fr 1fr; gap: 32px clamp(32px, 6vw, 88px); margin-top: 36px; }
+.jobs > div { border-top: 3px solid var(--teal); padding-top: 16px; }
+.jobs h3 { font-size: 22px; }
+.jobs p { margin: 6px 0 0; }
+.services-two img { width: 100%; }
+.services-two h2 { margin-top: 24px; }
+.services-two p { margin: 12px 0 0; }
+
+/* Sample risk report */
+.report-row { grid-template-columns: 1fr 1.25fr; margin-top: 26px; }
+.report { padding: 22px 26px 12px; background: #fff; border: 1px solid var(--line); border-radius: 6px; box-shadow: 10px 10px 0 #c9dfe6; }
+.report table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; }
+.report caption { padding-bottom: 14px; text-align: left; font-weight: 600; font-size: 18px; }
+.report caption span { display: block; font-weight: 400; font-size: 16px; color: var(--muted); }
+.report th, .report td { padding: 11px 12px 11px 0; border-top: 1px solid var(--line); text-align: left; font-weight: 400; }
+.report thead th { color: var(--muted); vertical-align: bottom; }
+.report tbody th { font-weight: 600; }
+.lv { display: inline-block; min-width: 78px; padding: 3px 10px; border-radius: 4px; text-align: center; color: var(--ink); }
+.lv.ok { background: #a9e2cc; }
+.lv.mid { background: #f8d99a; }
+.lv.bad { background: #f3a78f; }
+.lv.ctl { min-width: 0; padding: 3px 0; }
 .prose { max-width: 760px; }
 .prose h2 { margin: 48px 0 12px; font-size: clamp(28px, 2.4vw, 34px); line-height: 1.15; }
 .prose h3 { margin: 28px 0 8px; }
@@ -180,6 +202,9 @@ address { font-style: normal; }
   .course.row { grid-template-columns: 104px minmax(0, 1fr); gap: 14px 18px; align-items: start; }
   .course.row .btn { grid-column: 2; justify-self: start; }
 }
+@media (max-width: 1000px) {
+  .report-row { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 860px) {
   .course-page { display: block; }
   .course-body { padding-top: 44px; }
@@ -190,6 +215,13 @@ address { font-style: normal; }
   .nav { display: none; }
   .menu { display: block; }
   .grid { grid-template-columns: minmax(0, 1fr); }
+  .jobs { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .report { padding: 18px 14px 8px; box-shadow: 6px 6px 0 #c9dfe6; }
+  .report table, .report caption, .report thead, .report tbody { display: block; }
+  .report tr { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 6px 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .report th, .report td { padding: 0; border: 0; }
+  .report thead th:first-child { display: none; }
+  .report tbody th { grid-column: 1 / -1; }
   /* On a small screen the courses come before the list of services */
   .home { display: flex; flex-direction: column; }
   .home > *, .first-help { order: 3; }
