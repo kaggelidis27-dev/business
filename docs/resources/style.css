@@ -203,6 +203,17 @@ address { font-style: normal; }
 .services-two h2 { margin-top: 32px; }
 .services-two p { margin: 16px 0 0; }
 
+/* Course comparison table */
+.compare { width: 100%; border-collapse: collapse; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.5; }
+.compare th, .compare td { padding: 20px 24px 20px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; }
+.compare thead th { padding-top: 12px; padding-bottom: 12px; border-top: 0; color: var(--muted); }
+.compare tbody th { width: 25%; font-weight: 600; font-size: 18px; }
+.compare tbody th span { display: block; margin-top: 4px; font-weight: 400; font-size: 16px; }
+.compare b { font-weight: 600; }
+.compare .ours th, .compare .ours td { background: var(--pale); }
+.compare tr > :first-child { padding-left: 20px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px 16px; margin: 0; }
+
 /* Sample risk report */
 .report-row { grid-template-columns: 1fr 1.25fr; margin-top: 34px; }
 .report { padding: 22px 26px 12px; background: #fff; border: 1px solid var(--line); border-radius: 6px; box-shadow: 10px 10px 0 #c9dfe6; }
@@ -251,6 +262,15 @@ address { font-style: normal; }
   .report th, .report td { padding: 0; border: 0; }
   .report thead th:first-child { display: none; }
   .report tbody th { grid-column: 1 / -1; }
+  /* The comparison table becomes one block for each course */
+  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; }
+  .compare thead { display: none; }
+  .compare tbody th { width: auto; }
+  .compare tr { padding: 22px 0; border-top: 1px solid var(--line); }
+  .compare tr.ours { margin: 0 -24px; padding: 22px 24px; background: var(--pale); }
+  .compare th, .compare td, .compare tr > :first-child { padding: 0; border: 0; }
+  .compare td { position: relative; margin-top: 12px; padding-left: 98px; }
+  .compare td::before { content: attr(data-label); position: absolute; left: 0; color: var(--muted); }
   /* On a small screen the courses come before the list of services */
   .home { display: flex; flex-direction: column; }
   .home > *, .first-help { order: 3; }
