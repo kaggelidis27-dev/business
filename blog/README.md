@@ -1,5 +1,15 @@
 # Publishing a blog post
 
-Keep drafts here, outside the GitHub Pages publishing directory. Copy post-template.html to start a draft and replace the uppercase placeholders, including the slug, byline, date and metadata.
+Keep drafts in `blog/`, outside `docs/`. Copy `post-template.html` to start a draft and replace the uppercase placeholders (`ARTICLE_TITLE`, `ARTICLE_SLUG`, `ARTICLE_SUMMARY`, dates, direct answer, table, body, and FAQs).
 
-Once the post is approved, copy it to docs/articles/<slug>/index.html and remove its noindex tag. Link the title from docs/articles/index.html and add the canonical post URL to docs/sitemap.xml. For the first post, also replace the empty message, remove noindex from the blog index and add the index URL to the sitemap. Keep the blog out of site menus.
+## SEO & AEO Checklist before publishing
+- **Title:** 50–60 chars total including ` | Rush Consulting Ltd` (no colon-split titles).
+- **Meta description:** 140–155 chars, active voice, natural primary keyword.
+- **Company voice:** Author is `Rush Consulting Ltd` (no named people or portraits outside `/elearning/`).
+- **AEO structure:** 40–60 word direct answer right under the `<h1>`, at least one structured `<table>`, and an `#faq` section matching the `FAQPage` JSON-LD 1:1.
+- **Regulatory fact-check (Gate 1):** Open a GitHub PR for Elena or Kostas to verify any regulatory/legal claims before merging.
+
+## Publish steps
+1. Copy the approved file to `docs/articles/<slug>/index.html` and remove `<meta name="robots" content="noindex">`.
+2. Add the article card to `docs/articles/index.html`.
+3. Add `https://rushconsultingltd.com/articles/<slug>/` to `docs/sitemap.xml` and request indexing in Google Search Console.

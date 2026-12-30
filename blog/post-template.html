@@ -2,11 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO: 50–60 chars total including " | Rush Consulting Ltd" (22 chars). No colon-split titles. -->
   <title>ARTICLE_TITLE | Rush Consulting Ltd</title>
+  <!-- Remove noindex only when approved and moved to docs/articles/ARTICLE_SLUG/index.html -->
   <meta name="robots" content="noindex">
-  <link rel="canonical" href="https://rushconsultingltd.com/articles/ARTICLE_SLUG/">
+  <!-- SEO: 140–155 chars, active voice, concrete value, natural keyword. -->
   <meta name="description" content="ARTICLE_SUMMARY">
+  <link rel="canonical" href="https://rushconsultingltd.com/articles/ARTICLE_SLUG/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Rush Consulting Ltd">
   <meta property="og:title" content="ARTICLE_TITLE | Rush Consulting Ltd">
@@ -15,64 +18,171 @@
   <meta property="og:image" content="https://rushconsultingltd.com/resources/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="YYYY-MM-DD">
+  <meta property="article:modified_time" content="YYYY-MM-DD">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/resources/images/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="icon" href="/resources/images/favicon-48.png" sizes="48x48" type="image/png">
-  <link rel="apple-touch-icon" href="/resources/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/resources/site.css?v=2026-10-16b">
+  <link rel="icon" href="../../resources/images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../../resources/images/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="../../resources/images/apple-touch-icon.png">
+  <link rel="preload" href="../../resources/fonts/medula-one-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../resources/style.css?v=2026-12-29n">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rushconsultingltd.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://rushconsultingltd.com/articles/" },
+          { "@type": "ListItem", "position": 3, "name": "ARTICLE_TITLE", "item": "https://rushconsultingltd.com/articles/ARTICLE_SLUG/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://rushconsultingltd.com/articles/ARTICLE_SLUG/#article",
+        "headline": "ARTICLE_TITLE",
+        "description": "ARTICLE_SUMMARY",
+        "url": "https://rushconsultingltd.com/articles/ARTICLE_SLUG/",
+        "mainEntityOfPage": "https://rushconsultingltd.com/articles/ARTICLE_SLUG/",
+        "image": "https://rushconsultingltd.com/resources/images/og-image.png",
+        "inLanguage": "en",
+        "datePublished": "YYYY-MM-DD",
+        "dateModified": "YYYY-MM-DD",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://rushconsultingltd.com/#organization",
+          "name": "Rush Consulting Ltd",
+          "url": "https://rushconsultingltd.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://rushconsultingltd.com/#organization",
+          "name": "Rush Consulting Ltd",
+          "url": "https://rushconsultingltd.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://rushconsultingltd.com/resources/images/logo.png"
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "FAQ_QUESTION_1",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FAQ_ANSWER_1"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "FAQ_QUESTION_2",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FAQ_ANSWER_2"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">
-        <img src="/resources/images/hex-mark.png" alt="" width="273" height="183">
-        <span>
-          <span class="brand-name">Rush Consulting Ltd</span>
-          <span class="brand-tag">iGaming Consultants</span>
-        </span>
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="/#who-we-are">Who We Are</a></li>
-          <li><a href="/whatwedo/">What We Do</a></li>
-          <li><a href="/elearning/">E-learning</a></li>
-          <li><a href="/contact/">Contact Us</a></li>
-        </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="../../"><img src="../../resources/images/hex-mark.png" alt="" width="54" height="36">Rush Consulting Ltd</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Menu">
+          <a href="../../whatwedo/">Services</a>
+          <a href="../../elearning/">Courses</a>
+          <a href="../../#about">About</a>
+          <a href="../../contact/">Contact</a>
+        </nav>
+      </details>
+      <nav class="nav" aria-label="Main">
+          <a href="../../whatwedo/">Services</a>
+          <a href="../../elearning/">Courses</a>
+          <a href="../../#about">About</a>
+          <a href="../../contact/">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <article class="section">
-      <div class="wrap">
-        <h1>ARTICLE_TITLE</h1>
-        <p>By AUTHOR_NAME · <time datetime="YYYY-MM-DD">PUBLICATION_DATE</time></p>
-        <p>ARTICLE_BODY</p>
-        <a href="/articles/">All articles</a>
+    <article class="wrap page-top" style="max-width:780px">
+      <p><a class="back" href="../">All articles</a></p>
+      <h1>ARTICLE_TITLE</h1>
+      <p class="muted" style="margin:10px 0 28px">
+        By Rush Consulting Ltd · Published <time datetime="YYYY-MM-DD">PUBLICATION_DATE</time> · Updated <time datetime="YYYY-MM-DD">UPDATED_DATE</time>
+      </p>
+
+      <!-- AEO Direct Answer: 40–60 words answering the core query immediately for AI Overviews & LLM citations -->
+      <section class="pale" style="padding:22px 24px;margin:0 0 36px" aria-label="Key takeaway">
+        <p class="lead" style="margin:0">DIRECT_ANSWER_SUMMARY</p>
+      </section>
+
+      <!-- Main Article Body: use clear H2s, short prose, and at least one structured comparison/facts table -->
+      <h2>SECTION_1_HEADING</h2>
+      <p>SECTION_1_BODY</p>
+
+      <!-- AEO Structured Table (highest citation format for Google AI Overviews, ChatGPT, Perplexity) -->
+      <div class="report" style="margin:28px 0 36px;overflow-x:auto">
+        <table>
+          <caption>TABLE_CAPTION</caption>
+          <thead>
+            <tr>
+              <th scope="col">COLUMN_1</th>
+              <th scope="col">COLUMN_2</th>
+              <th scope="col">COLUMN_3</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">ROW_1_LABEL</th>
+              <td>ROW_1_VAL_2</td>
+              <td>ROW_1_VAL_3</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
+
+      <h2>SECTION_2_HEADING</h2>
+      <p>SECTION_2_BODY</p>
+
+      <!-- AEO FAQ Section: keep questions and answers 1:1 with the FAQPage JSON-LD above -->
+      <section id="faq" style="margin-top:48px">
+        <h2>Frequently asked questions</h2>
+        <dl>
+          <dt class="h3" style="margin-top:20px">FAQ_QUESTION_1</dt>
+          <dd style="margin:8px 0 0">FAQ_ANSWER_1</dd>
+          <dt class="h3" style="margin-top:20px">FAQ_QUESTION_2</dt>
+          <dd style="margin:8px 0 0">FAQ_ANSWER_2</dd>
+        </dl>
+      </section>
+
+      <!-- Contextual Internal Links & Conversion CTA -->
+      <section class="pale" style="padding:24px;margin:48px 0 24px">
+        <h2 class="mid" style="margin:0 0 10px">CTA_HEADING</h2>
+        <p style="margin:0 0 18px">CTA_BODY</p>
+        <p style="margin:0">
+          <a class="btn" href="../../elearning/anti-money-laundering-in-gambling/">See the AML course</a>
+          <a class="btn line" href="../../contact/" style="margin-left:10px">Contact us</a>
+        </p>
+      </section>
     </article>
   </main>
 
-  <footer class="site-footer">
+  <footer class="foot">
     <div class="wrap">
-      <span>© 2026 Rush Consulting Ltd. All rights reserved.</span>
-      <a href="/privacy/">Privacy Policy</a>
+      <span>© 2027 Rush Consulting Ltd, Malta</span>
+      <a href="mailto:contact@rushconsultingltd.com">contact@rushconsultingltd.com</a>
     </div>
   </footer>
-
-  <script>
-    var toggle = document.querySelector('.menu-toggle');
-    var nav = document.getElementById('site-nav');
-    toggle.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-    });
-    nav.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
-    });
-  </script>
 </body>
 </html>
