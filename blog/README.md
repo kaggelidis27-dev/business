@@ -5,9 +5,9 @@ Keep drafts in `blog/`, outside `docs/`. Copy `post-template.html` to start a dr
 ## SEO & AEO Checklist before publishing
 - **Title:** 50–60 chars total including ` | Rush Consulting Ltd` (no colon-split titles).
 - **Meta description:** 140–155 chars, active voice, natural primary keyword.
-- **Company voice:** Author is `Rush Consulting Ltd` (no named people or portraits outside `/elearning/`).
+- **Company voice:** Eleni Panagiotopoulou is the article author (Person). Rush Consulting Ltd is the publisher (Organization).
 - **AEO structure:** 40–60 word direct answer right under the `<h1>`, at least one structured `<table>`, and an `#faq` section matching the `FAQPage` JSON-LD 1:1.
-- **Regulatory fact-check (Gate 1):** Open a GitHub PR for Elena or Kostas to verify any regulatory/legal claims before merging.
+- **Regulatory fact-check (Gate 1):** Keep the uncommitted draft under blog/ with noindex. Give Elena or Kostas a Markdown review document with sign-off questions and claims first, followed by the full rendered article. Publish after approval.
 
 ## Publish steps
 1. Copy the approved file to `docs/articles/<slug>/index.html` and remove `<meta name="robots" content="noindex">`.
